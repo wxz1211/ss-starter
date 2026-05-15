@@ -1,2 +1,2 @@
 # ss-starter
-some shells!
+some shells
